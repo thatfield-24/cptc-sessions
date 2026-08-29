@@ -14,5 +14,5 @@ In each session folder there will be requested checkpoints as well as an example
 2. Within the folder create a .md file titled "session#.md" where # is the relevant session
 3. In the file write a little bit about each checkpoint with releveant information using a hashtag (#) to create headers for each checkpoint.
 4. Upload your images. Upload your images into the "session#" folder and using markdown reference these images
-5. Using the following format with an exclamation point (!) before the square bracket will insert the image into your .md file where it can be seen inGithub Repository your  [alt text](filename.png)
+5. Using the following format ![Example .md Image](image.png) will insert the image into your .md file where it can be seen in your Github Repository
 6. If you need any additional help with the markdown language a cheatsheet is available at [Markdown Cheatsheet Github](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet)
