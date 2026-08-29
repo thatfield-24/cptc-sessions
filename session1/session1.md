@@ -9,4 +9,4 @@ The following checkpoints are being requested. Under each checkpoint is an examp
 ![Telnet Connection to Demo Machine](telnet_administrator.png)
 
 * SCREENSHOT the SMB access to the sambashare 
-![SMB Access](sambashare)
+![SMB Access](sambashare.png)
